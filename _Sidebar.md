@@ -6,7 +6,7 @@
 ## vue notes
 
 * [UI frame](https://github.com/toSeeTheWorld/note/wiki/UI-frame-powered-with-Vue)
-* [vuex](https://github.com/toSeeTheWorld/note/wiki/_new)
+* [vuex](https://github.com/toSeeTheWorld/note/wiki/vuex)
 
 ## html notes
 
