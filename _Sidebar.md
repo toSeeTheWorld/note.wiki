@@ -1,7 +1,7 @@
 ## back end notes
 
-* [express]()
-* [node.js]()
+* [express](https://github.com/toSeeTheWorld/note/wiki/express)
+* [node.js](https://github.com/toSeeTheWorld/note/wiki/node.js)
 
 ## vue notes
 
