@@ -29,4 +29,4 @@
 
 ## tools
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [fiddler](https://github.com/toSeeTheWorld/note/wiki/fiddler)
