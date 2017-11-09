@@ -7,6 +7,7 @@
 
 * [UI frame](https://github.com/toSeeTheWorld/note/wiki/UI-frame-powered-with-Vue)
 * [vuex](https://github.com/toSeeTheWorld/note/wiki/vuex)
+* [scattered data](https://github.com/toSeeTheWorld/note/wiki/scattered-vue-data)
 
 ## html notes
 
