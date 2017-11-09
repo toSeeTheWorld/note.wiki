@@ -1,1 +1,8 @@
-a link
+[v-model详解](http://www.php.cn/div-tutorial-370597.html)  
+[vue-cli构建vue项目 - 博客园](http://www.cnblogs.com/xuange306/p/6092225.html)  
+[vue-cli中关闭eslint](https://jingyan.baidu.com/article/4b52d702b5f490fc5d774b10.html)  
+[vue-cli+vux 构建过程 - 博客园](http://www.cnblogs.com/star-wind/p/6741974.html)  
+[.vue文件中name的作用](https://cn.vuejs.org/v2/api/#name)  
+[vue-devtools开发工具安装 - CSDN博客](http://blog.csdn.net/sinat_17775997/article/details/70224280)  
+[Vue slot 内容分发 - CSDN博客](http://blog.csdn.net/sinat_17775997/article/details/52484072)  
+[vue下跨域设置](https://segmentfault.com/a/1190000008629361)  
