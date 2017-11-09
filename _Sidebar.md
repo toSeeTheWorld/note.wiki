@@ -5,7 +5,7 @@
 
 ## vue notes
 
-* [UI frame](https://github.com/onevcat/Kingfisher/wiki/FAQ)
+* [UI frame](https://github.com/toSeeTheWorld/note/wiki/UI-frame-powered-with-Vue)
 
 ## html notes
 
