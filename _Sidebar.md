@@ -2,7 +2,7 @@
 
 * [express](https://github.com/toSeeTheWorld/note/wiki/express)
 * [node.js](https://github.com/toSeeTheWorld/note/wiki/node.js)
-* [mysql.js](https://github.com/toSeeTheWorld/note/wiki/mysql.js)
+* [mysql.js](https://github.com/toSeeTheWorld/note/wiki/mysql)
 
 ## vue notes
 
