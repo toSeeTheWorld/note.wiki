@@ -6,3 +6,4 @@
 [vue-devtools开发工具安装 - CSDN博客](http://blog.csdn.net/sinat_17775997/article/details/70224280)  
 [Vue slot 内容分发 - CSDN博客](http://blog.csdn.net/sinat_17775997/article/details/52484072)  
 [vue下跨域设置](https://segmentfault.com/a/1190000008629361)  
+[vue-router 2](https://router.vuejs.org/zh-cn/)  
