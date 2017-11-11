@@ -32,6 +32,7 @@
 
 * [fiddler](https://github.com/toSeeTheWorld/note/wiki/fiddler)
 
-## tools
+## others
 
 * [scattered data](https://github.com/toSeeTheWorld/note/wiki/scattered-data)
+* [study website](https://github.com/toSeeTheWorld/note/wiki/study-website)
