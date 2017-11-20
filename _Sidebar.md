@@ -6,7 +6,7 @@
 
 ## vue notes
 
-* [vue.js 官网](https://cn.vuejs.org/)
+* [vue.js official website](https://cn.vuejs.org/)
 * [UI frame](https://github.com/toSeeTheWorld/note/wiki/UI-frame-powered-with-Vue)
 * [vuex](https://github.com/toSeeTheWorld/note/wiki/vuex)
 * [scattered data](https://github.com/toSeeTheWorld/note/wiki/scattered-vue-data)
