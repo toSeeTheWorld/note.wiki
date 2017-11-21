@@ -27,3 +27,39 @@ display: -webkit-box;
 
 方法2：子容器加display:block;
 ```
+
+### 清除浮动
+```
+.selector {
+  content: '';
+  display: table;
+  visibility: hidden;
+  clear: both;
+}
+```
+
+### 手机端a标签点击链接变蓝色色块的问题
+```
+-webkit-tap-highlight-color:rgba(0,0,0,0);  把它透明了
+```
+
+### 阴影
+```
+.shadow{ box-shadow: 0 0 3px #000;}
+```
+
+### 修改placeholder样式
+```
+input::-webkit-input-placeholder {
+　　color:#999;font-size:14px;
+　　}
+input:-moz-placeholder {
+　　color:#999;font-size:14px;
+　　}
+input::-moz-placeholder {
+　　color:#999;font-size:14px;
+　　}
+input:-ms-input-placeholder {
+　　color:#999;font-size:14px;
+}
+```
