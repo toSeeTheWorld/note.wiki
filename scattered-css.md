@@ -52,13 +52,13 @@ display: -webkit-box;
 ```
 input::-webkit-input-placeholder {
 　　color:#999;font-size:14px;
-　　}
+}
 input:-moz-placeholder {
 　　color:#999;font-size:14px;
-　　}
+}
 input::-moz-placeholder {
 　　color:#999;font-size:14px;
-　　}
+}
 input:-ms-input-placeholder {
 　　color:#999;font-size:14px;
 }
