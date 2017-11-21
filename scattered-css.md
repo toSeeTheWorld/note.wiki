@@ -24,5 +24,6 @@ display: -webkit-box;
 ### inline-block造成的3px间隔问题
 ```
 方法1：父容器加font-size:0;
+
 方法2：子容器加display:block;
 ```
