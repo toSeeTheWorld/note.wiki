@@ -30,7 +30,7 @@ display: -webkit-box;
 
 ### 清除浮动
 ```
-.selector {
+.selector:after {
   content: '';
   display: table;
   visibility: hidden;
