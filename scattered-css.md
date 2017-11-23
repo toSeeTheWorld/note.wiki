@@ -71,4 +71,10 @@ input:-ms-input-placeholder {
     color: #a9a9a9;
     line-height: 4.6rem;
 }
+Example:
+.input:empty::before{  
+    color:lightgrey;  
+    content:attr(placeholder);  
+}  
+<div class="input" contenteditable placeholder="请输入文字"></div>  
 ```
