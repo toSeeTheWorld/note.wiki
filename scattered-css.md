@@ -63,3 +63,12 @@ input:-ms-input-placeholder {
 　　color:#999;font-size:14px;
 }
 ```
+
+### content 与 :before 及 :after 配合，插入生成内容
+```
+.selector:empty:after {
+    content: attr(placeholder);
+    color: #a9a9a9;
+    line-height: 4.6rem;
+}
+```
