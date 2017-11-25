@@ -21,10 +21,7 @@
 
 ## javascript notes
 
-* [javascript](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [jquery](http://onevcat.github.io/Kingfisher/)
+* [scattered data](https://github.com/toSeeTheWorld/note/wiki/scattered-js)
 
 ## tools
 
