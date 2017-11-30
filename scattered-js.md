@@ -1,1 +1,2 @@
-[js eval() -- W3school](http://www.w3school.com.cn/jsref/jsref_eval.asp)
+[js eval() -- W3school](http://www.w3school.com.cn/jsref/jsref_eval.asp)  
+[DocumentFragment](https://github.com/toSeeTheWorld/note/wiki/DocumentFragment-%E5%AF%B9%E8%B1%A1)
