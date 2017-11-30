@@ -20,10 +20,10 @@ console.log("方法一用时：" + (timer2.getTime() - timer1.getTime()));
 var timer3 = new Date();
 var oFrag = document.createDocumentFragment();
 for(var i = 0; i < 10000; i++)	{
-	var op = document.createElement("P");
-	var oText = document.createTextNode("test2");
-	op.appendChild(oText);
-	oFrag.appendChild(op);
+  var op = document.createElement("P");
+  var oText = document.createTextNode("test2");
+  op.appendChild(oText);
+  oFrag.appendChild(op);
 }
 document.body.appendChild(oFrag);
 
