@@ -1,9 +1,10 @@
 [DocumentFragment 对象 - w3cSchool](http://www.w3school.com.cn/xmldom/dom_documentfragment.asp)  
-  
-下面的方法2效率会比方法1快很多  
+
+#### 下面的实例体现了DocumentFragment的使用对dom操作性能的提升
+（demo2花费的时间比demo1少）
 
 ```
-// 方法1
+// demo1
 var timer1 = new Date();
 
 for(var i = 0; i < 10000; i++) {
@@ -16,7 +17,7 @@ for(var i = 0; i < 10000; i++) {
 var timer2 = new Date();
 console.log("方法一用时：" + (timer2.getTime() - timer1.getTime()));
 
-// 方法2
+// demo2
 var timer3 = new Date();
 var oFrag = document.createDocumentFragment();
 for(var i = 0; i < 10000; i++)	{
