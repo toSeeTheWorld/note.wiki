@@ -21,7 +21,7 @@
 
 ## javascript notes
 
-* [Lodash](http://www.jianshu.com/p/7436e40ac5d1)
+* [Lodash](https://github.com/toSeeTheWorld/note/wiki/Lodash)
 * [scattered data](https://github.com/toSeeTheWorld/note/wiki/scattered-js)
 
 ## tools
