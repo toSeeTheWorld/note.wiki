@@ -1,3 +1,7 @@
+## 插件
 [页面拖拽](http://rubaxa.github.io/Sortable/)  
 [复制到剪贴板 ZeroClipboard](http://code.ciaoca.com/javascript/zeroclipboard/)  
 
+
+## 插件技巧
+[echarts -- 调整图表位置大小](https://zhidao.baidu.com/question/2120189701922336907.html)  
