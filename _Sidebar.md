@@ -17,11 +17,12 @@
 
 ## css notes
 
-* [scattered data](https://github.com/toSeeTheWorld/note/wiki/scattered-css)
+* [code fragment](https://github.com/toSeeTheWorld/note/wiki/css-code-fragment)
 
 ## javascript notes
 
 * [Lodash](https://github.com/toSeeTheWorld/note/wiki/Lodash)
+* [code fragment](https://github.com/toSeeTheWorld/note/wiki/js-code-fragment)  
 * [scattered data](https://github.com/toSeeTheWorld/note/wiki/scattered-js)
 
 ## tools
