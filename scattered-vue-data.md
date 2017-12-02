@@ -9,3 +9,4 @@
 [vue-router 2](https://router.vuejs.org/zh-cn/)  
 [父子组件传值](http://www.cnblogs.com/daiwenru/p/6694530.html)  
 [vue开源项目库汇总](https://segmentfault.com/p/1210000008583242/read?from=timeline)  
+[webpack with vue-cli 配置说明](http://blog.csdn.net/hongchh/article/details/55113751)  
