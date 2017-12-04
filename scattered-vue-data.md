@@ -7,6 +7,7 @@
 [Vue slot 内容分发 - CSDN博客](http://blog.csdn.net/sinat_17775997/article/details/52484072)  
 [vue下跨域设置](https://segmentfault.com/a/1190000008629361)  
 [vue-router 2](https://router.vuejs.org/zh-cn/)  
+[vue-loader](https://vue-loader.vuejs.org/zh-cn/)  
 [父子组件传值](http://www.cnblogs.com/daiwenru/p/6694530.html)  
 [vue开源项目库汇总](https://segmentfault.com/p/1210000008583242/read?from=timeline)  
 [webpack with vue-cli 配置说明](http://blog.csdn.net/hongchh/article/details/55113751)  
