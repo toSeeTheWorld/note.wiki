@@ -36,7 +36,7 @@
 * [image compression](https://tinypng.com/)
 * [scattered data](https://github.com/toSeeTheWorld/note/wiki/tools-scattered-data)
 
-## UI&UE666
+## UI&UE
 
 * [material resources](https://github.com/toSeeTheWorld/note/wiki/UIUE-material-resources)
 
