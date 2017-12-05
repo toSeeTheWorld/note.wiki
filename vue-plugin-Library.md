@@ -1,2 +1,2 @@
 [Vue-Occupy -- 数据占位](https://segmentfault.com/a/1190000008511102)  
-[Axios](https://www.kancloud.cn/yunye/axios/234845)  
+[Axios document](https://www.kancloud.cn/yunye/axios/234845)  
