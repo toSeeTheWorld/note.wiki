@@ -34,7 +34,8 @@
 
 * [fiddler](https://github.com/toSeeTheWorld/note/wiki/fiddler)
 * [image compression](https://tinypng.com/)
-* [scattered data](https://github.com/toSeeTheWorld/note/wiki/tools-scattered-data)
+* [scattered data](https://github.com/toSeeTheWorld/note/wiki/tools-scattered-data)  
+* [webpack](https://github.com/toSeeTheWorld/note/wiki/webpack)
 
 ## UI&UE
 
