@@ -13,6 +13,8 @@
 [webpack with vue-cli 配置说明](http://blog.csdn.net/hongchh/article/details/55113751)  
 [proxyTable -- 跨域](http://www.jianshu.com/p/95b2caf7e0da)  
 [computed的get与set](http://www.cnblogs.com/zycbloger/p/6428907.html)  
+[vue生命周期](https://segmentfault.com/a/1190000008010666)  
+
 
 
 ### 合集站点  
