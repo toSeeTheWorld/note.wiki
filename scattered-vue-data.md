@@ -12,3 +12,6 @@
 [vue开源项目库汇总](https://segmentfault.com/p/1210000008583242/read?from=timeline)  
 [webpack with vue-cli 配置说明](http://blog.csdn.net/hongchh/article/details/55113751)  
 [proxyTable -- 跨域](http://www.jianshu.com/p/95b2caf7e0da)  
+
+** 合集站点
+[vue 各种合集](https://www.awesomes.cn/subject/vue#应用-框架)  
