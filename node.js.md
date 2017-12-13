@@ -1,3 +1,4 @@
 [node.js fs -- runoob](http://www.runoob.com/nodejs/nodejs-fs.html)  
 [node.js fs -- 简书](http://www.jianshu.com/p/5683c8a93511)  
+[node -- document en](https://nodejs.org/dist/latest-v8.x/docs/api/)  
 [cnode -- node.js中文社区](http://cnodejs.org/)  
