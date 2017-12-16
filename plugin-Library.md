@@ -1,6 +1,7 @@
 ## 插件
 [页面拖拽](http://rubaxa.github.io/Sortable/)  
 [复制到剪贴板 ZeroClipboard](http://code.ciaoca.com/javascript/zeroclipboard/)  
+[html2canvas](http://html2canvas.hertzen.com/)  
 
 
 ## 插件技巧
