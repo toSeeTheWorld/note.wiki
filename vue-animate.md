@@ -1,5 +1,5 @@
 ### 淡入  
-> <transition name="fadeIn">
+> 123
 ```
 .fadeIn-enter-active {
   transition: opacity .8s
