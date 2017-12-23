@@ -11,6 +11,7 @@
 * [vue.js official website](https://cn.vuejs.org/)
 * [UI frame](https://github.com/toSeeTheWorld/note/wiki/UI-frame-powered-with-Vue)
 * [vuex](https://github.com/toSeeTheWorld/note/wiki/vuex)
+* [vue animate](https://github.com/toSeeTheWorld/note/wiki/vue-animate)
 * [scattered data](https://github.com/toSeeTheWorld/note/wiki/scattered-vue-data)
 * [plugin Library](https://github.com/toSeeTheWorld/note/wiki/vue-plugin-Library)
 
