@@ -1,4 +1,4 @@
-### 淡入
+### 淡入  
 > <transition name="fadeIn">
 ```
 .fadeIn-enter-active {
