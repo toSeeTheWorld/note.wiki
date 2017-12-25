@@ -1,7 +1,7 @@
 ### 单行文字超出省略号  
 ```
 overflow: hidden;
-text-overflow:ellipsis;
+text-overflow: ellipsis;
 white-space: nowrap;
 ```  
 
