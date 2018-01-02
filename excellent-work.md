@@ -1,1 +1,1 @@
-* [惊艳的动态标题效果](http://wow.techbrood.com/fiddle/6702)  
+[惊艳的动态标题效果](http://wow.techbrood.com/fiddle/6702)  
