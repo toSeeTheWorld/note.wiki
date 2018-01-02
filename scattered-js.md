@@ -5,4 +5,5 @@
 [注释规范 -- 博客园](https://www.cnblogs.com/chris-oil/p/5387129.html)  
 [WebSocket -- 阮一峰](http://www.ruanyifeng.com/blog/2017/05/websocket.html)  
 [Blob对象与分片上传实现 -- cnblogs](http://www.cnblogs.com/hhhyaaon/p/5928152.html)  
+[FileReader对象与本地预览 -- cnblogs](http://www.cnblogs.com/hhhyaaon/p/5929492.html)  
 
