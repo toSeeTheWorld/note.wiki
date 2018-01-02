@@ -3,4 +3,5 @@
 [WebSocket -- runoob](http://www.runoob.com/html/html5-websocket.html)  
 [匿名函数前加! ~等符号的作用(另前加;主要是应对代码压缩)](https://www.cnblogs.com/xjser/p/5210697.html)  
 [注释规范 -- 博客园](https://www.cnblogs.com/chris-oil/p/5387129.html)  
+[WebSocket -- 阮一峰](http://www.ruanyifeng.com/blog/2017/05/websocket.html)  
 
