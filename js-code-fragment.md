@@ -9,4 +9,14 @@ var mm = time.getMinutes();//分
 var s = time.getSeconds();//秒
 console.log(y+"-"+m+"-"+d+" "+h+":"+mm+":"+s)
 ```  
+### 强制类型转换
+```
+var bool = !!"c";
+console.log(typeof bool); // boolean
 
+var num = +"1234";
+console.log(typeof num); // number
+
+var str = ""+ 1234;
+console.log(typeof str); // string
+```
