@@ -1,3 +1,5 @@
+### 库
+[vue-animate](https://github.com/haydenbbickerton/vue-animate)  
 ### 淡入  
 > \<transition name="fadeIn">\</transition>
 ```
