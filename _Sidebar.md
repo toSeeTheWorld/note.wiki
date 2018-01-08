@@ -5,6 +5,7 @@
 * [express](https://github.com/toSeeTheWorld/note/wiki/express)
 * [mysql.js](https://github.com/toSeeTheWorld/note/wiki/mysql)
 * [node.js](https://github.com/toSeeTheWorld/note/wiki/node.js)
+* [scattered data](https://github.com/toSeeTheWorld/note/wiki/scattered-back-end-data)
 
 ## vue notes
 
