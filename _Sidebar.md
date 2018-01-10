@@ -48,6 +48,6 @@
 
 ## others
 
-* [scattered data](https://github.com/toSeeTheWorld/note/wiki/scattered-data)
+* [pm](https://github.com/toSeeTheWorld/note/wiki/pm)
 * [study website](https://github.com/toSeeTheWorld/note/wiki/study-website)  
 * [excellent work](https://github.com/toSeeTheWorld/note/wiki/excellent-work)  
