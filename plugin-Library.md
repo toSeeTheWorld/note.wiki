@@ -3,6 +3,7 @@
 [复制到剪贴板 ZeroClipboard](http://code.ciaoca.com/javascript/zeroclipboard/)  
 [html2canvas](http://html2canvas.hertzen.com/)  
 [swiper](http://www.swiper.com.cn/)  
+[FullCalendar](https://fullcalendar.io/)  
 
 
 ## 插件技巧
