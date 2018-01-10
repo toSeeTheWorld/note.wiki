@@ -14,4 +14,6 @@
 [注释规范 -- 博客园](https://www.cnblogs.com/chris-oil/p/5387129.html)  
 [Blob对象与分片上传实现 -- cnblogs](http://www.cnblogs.com/hhhyaaon/p/5928152.html)  
 [FileReader对象与本地预览 -- cnblogs](http://www.cnblogs.com/hhhyaaon/p/5929492.html)  
+[Cookie,LocalStorage与sessionStorage对比](http://blog.csdn.net/lttxzmj/article/details/61921551)  
+
 
