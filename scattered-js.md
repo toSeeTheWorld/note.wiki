@@ -1,5 +1,9 @@
+[js Object.getOwnPropertyNames() -- MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/getOwnPropertyNames) 
+[Object.keys()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Object/keys)  
+[Object.defineProperty()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperty)  
+[Object.create()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Object/create)  
+[Object.assign()](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Object/assign)   
 [js eval() -- W3school](http://www.w3school.com.cn/jsref/jsref_eval.asp)  
-[js Object.getOwnPropertyNames() -- MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/getOwnPropertyNames)  
 [js DocumentFragment -- wiki note](https://github.com/toSeeTheWorld/note/wiki/DocumentFragment-%E5%AF%B9%E8%B1%A1)  
 [apply()和call() -- 脚本之家](http://www.jb51.net/article/30883.htm)  
 
