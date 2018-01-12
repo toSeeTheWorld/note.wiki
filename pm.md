@@ -3,4 +3,4 @@
 [npm scripts 使用指南 -- 阮一峰](http://www.ruanyifeng.com/blog/2016/10/npm_scripts.html)  
 [Shell脚本简介 -- 简书](https://www.jianshu.com/p/10a7955f1ccd)  
 
-[git]()  
+[git](https://github.com/toSeeTheWorld/note/wiki/git)  
