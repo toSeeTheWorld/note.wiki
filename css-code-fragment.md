@@ -38,6 +38,12 @@ display: -webkit-box;
 }
 ```
 
+### 透明度
+```
+opacity: .8;
+filter:  alpha(opacity=80);
+```
+
 ### 手机端a标签点击链接变蓝色色块的问题
 ```
 -webkit-tap-highlight-color:rgba(0,0,0,0);  把它透明了
