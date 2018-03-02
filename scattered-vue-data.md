@@ -1,4 +1,5 @@
 ### 教程
+[vue自定义指令](https://cn.vuejs.org/v2/guide/custom-directive.html)  
 [vue-router2 -- 官网](https://router.vuejs.org/zh-cn/)  
 [vue-loader](https://vue-loader.vuejs.org/zh-cn/)  
 [vue-cli构建vue项目 - 博客园](http://www.cnblogs.com/xuange306/p/6092225.html)  
