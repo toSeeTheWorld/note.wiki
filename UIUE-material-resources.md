@@ -5,4 +5,5 @@
 [一些有趣效果](https://codepen.io/2017/popular/pens/)  
 
 ### 优秀个站
-[优秀个站](https://www.bitrix24.com/)
+[优秀个站1](https://www.bitrix24.com/)
+[优秀个站2](http://47.95.72.255/default/index.html)  
