@@ -6,6 +6,7 @@
 [eval() -- W3school](http://www.w3school.com.cn/jsref/jsref_eval.asp)  
 [DocumentFragment -- wiki note](https://github.com/toSeeTheWorld/note/wiki/DocumentFragment-%E5%AF%B9%E8%B1%A1)  
 [apply()和call() -- 脚本之家](http://www.jb51.net/article/30883.htm)  
+[for-of,for-in -- 深入浅出](http://www.infoq.com/cn/articles/es6-in-depth-iterators-and-the-for-of-loop)  
 
 [WebSocket -- runoob](http://www.runoob.com/html/html5-websocket.html)  
 [WebSocket -- 阮一峰](http://www.ruanyifeng.com/blog/2017/05/websocket.html)  
