@@ -2,6 +2,7 @@
 [vue自定义指令](https://cn.vuejs.org/v2/guide/custom-directive.html)  
 [vue-router2 -- 官网](https://router.vuejs.org/zh-cn/)  
 [vue-loader](https://vue-loader.vuejs.org/zh-cn/)  
+[vue-resource](http://blog.csdn.net/u013778905/article/details/54235906)  
 [vue-cli构建vue项目 - 博客园](http://www.cnblogs.com/xuange306/p/6092225.html)  
 [vue-cli中关闭eslint](https://jingyan.baidu.com/article/4b52d702b5f490fc5d774b10.html)  
 [vue-devtools开发工具安装 - CSDN博客](http://blog.csdn.net/sinat_17775997/article/details/70224280)  
