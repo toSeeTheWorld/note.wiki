@@ -6,6 +6,7 @@
 [vue-cli中关闭eslint](https://jingyan.baidu.com/article/4b52d702b5f490fc5d774b10.html)  
 [vue-devtools开发工具安装 - CSDN博客](http://blog.csdn.net/sinat_17775997/article/details/70224280)  
 [父子组件传值](http://www.cnblogs.com/daiwenru/p/6694530.html)  
+[列表渲染中key的作用](https://cn.vuejs.org/v2/guide/list.html#key)  
 
 ### 解决方案
 [Vue 改变数组中对象的属性不重新渲染View的解决方案1](https://www.cnblogs.com/tugenhua0707/p/7440400.html)  
