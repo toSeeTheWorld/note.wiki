@@ -15,5 +15,5 @@
 [Blob对象与分片上传实现 -- cnblogs](http://www.cnblogs.com/hhhyaaon/p/5928152.html)  
 [FileReader对象与本地预览 -- cnblogs](http://www.cnblogs.com/hhhyaaon/p/5929492.html)  
 [Cookie,LocalStorage与sessionStorage对比](http://blog.csdn.net/lttxzmj/article/details/61921551)  
-
+[console.log不按顺序输出对象数组原因](https://segmentfault.com/q/1010000010232676)   
 
