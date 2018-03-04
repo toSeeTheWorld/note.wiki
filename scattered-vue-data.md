@@ -8,6 +8,7 @@
 [vue-devtools开发工具安装 - CSDN博客](http://blog.csdn.net/sinat_17775997/article/details/70224280)  
 [父子组件传值](http://www.cnblogs.com/daiwenru/p/6694530.html)  
 [列表渲染中key的作用](https://cn.vuejs.org/v2/guide/list.html#key)  
+[slot的scope传递](http://www.51xuediannao.com/javascript/vue_slot_scope.html)  
 
 ### 解决方案
 [Vue 改变数组中对象的属性不重新渲染View的解决方案1](https://www.cnblogs.com/tugenhua0707/p/7440400.html)  
