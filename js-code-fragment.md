@@ -22,7 +22,10 @@ console.log(typeof str); // string
 ```
 ### 强制类型转换
 ```
-superCopy: obj => {
-  return JSON.parse(JSON.stringify(obj))
+const Util = {
+  superCopy: obj => {
+    return JSON.parse(JSON.stringify(obj))
+  }
 }
+export default Util
 ```
