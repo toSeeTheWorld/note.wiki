@@ -20,3 +20,9 @@ console.log(typeof num); // number
 var str = ""+ 1234;
 console.log(typeof str); // string
 ```
+### 强制类型转换
+```
+superCopy: obj => {
+  return JSON.parse(JSON.stringify(obj))
+}
+```
