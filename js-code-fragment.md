@@ -20,7 +20,7 @@ console.log(typeof num); // number
 var str = ""+ 1234;
 console.log(typeof str); // string
 ```
-### Util.js 强制类型转换
+### 强制类型转换(Util.js)
 ```
 const Util = {
   superCopy: obj => {
