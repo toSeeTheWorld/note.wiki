@@ -5,4 +5,4 @@
 [cnode -- node.js中文社区](http://cnodejs.org/)  
 [node debug](http://i5ting.github.io/node-debug-tutorial/)  
 
-[node modules](https://github.com/toSeeTheWorld/note/wiki/node-modules)  
+[node modules合集](https://github.com/toSeeTheWorld/note/wiki/node-modules)  
