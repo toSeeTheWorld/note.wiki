@@ -4,7 +4,7 @@
 [html2canvas](http://html2canvas.hertzen.com/)  
 [swiper](http://www.swiper.com.cn/)  
 [FullCalendar](https://fullcalendar.io/)  
-
+[HIGHCHARTS](https://www.hcharts.cn/)  
 
 ## 插件技巧
 [echarts -- 调整图表位置大小](https://zhidao.baidu.com/question/2120189701922336907.html)  
