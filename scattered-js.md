@@ -9,6 +9,7 @@
 [for-of,for-in -- 深入浅出](http://www.infoq.com/cn/articles/es6-in-depth-iterators-and-the-for-of-loop)  
 
 [JS面向对象，继承机制，原型讲解 -- 阮一峰](http://www.ruanyifeng.com/blog/2011/06/designing_ideas_of_inheritance_mechanism_in_javascript.html)  
+[类数组对象与Array.prototype.slice.call()方法详解](http://www.cnblogs.com/dingxiaoyue/p/4948166.html)  
 [WebSocket -- runoob](http://www.runoob.com/html/html5-websocket.html)  
 [WebSocket -- 阮一峰](http://www.ruanyifeng.com/blog/2017/05/websocket.html)  
 [匿名函数前加! ~等符号的作用(另前加;主要是应对代码压缩)](https://www.cnblogs.com/xjser/p/5210697.html)  
