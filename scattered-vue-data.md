@@ -1,6 +1,6 @@
 ### 教程
 [vue自定义指令](https://cn.vuejs.org/v2/guide/custom-directive.html)  
-[vue-router2 -- 官网](https://router.vuejs.org/zh-cn/)  
+[vue-router2 -- doc](https://router.vuejs.org/zh-cn/)  
 [vue-loader](https://vue-loader.vuejs.org/zh-cn/)  
 [vue-resource](http://blog.csdn.net/u013778905/article/details/54235906)  
 [vue-cli构建vue项目 - 博客园](http://www.cnblogs.com/xuange306/p/6092225.html)  
@@ -10,6 +10,7 @@
 [列表渲染中key的作用](https://cn.vuejs.org/v2/guide/list.html#key)  
 [Vue.nextTick](https://cn.vuejs.org/v2/api/#vm-nextTick)  
 [slot的scope传递](http://www.51xuediannao.com/javascript/vue_slot_scope.html)  
+[computed属性 -- doc](https://cn.vuejs.org/v2/api/#computed)  
 
 ### 解决方案
 [Vue 改变数组中对象的属性不重新渲染View的解决方案1](https://www.cnblogs.com/tugenhua0707/p/7440400.html)  
