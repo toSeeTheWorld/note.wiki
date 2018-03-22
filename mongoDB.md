@@ -1,6 +1,7 @@
 #### 教程
 [monk -- doc](https://automattic.github.io/monk/)  
 [mongoose -- doc(zh)](https://mongoose.shujuwajue.com/)  
+[mongoose -- doc(en)](http://mongoosejs.com/docs/guide.html)  
 [MongoDB -- runoob](http://www.runoob.com/mongodb/mongodb-tutorial.html)  
 [mongoDB安装教程 -- csdn](http://blog.csdn.net/qq_27093465/article/details/54574948)  
 
