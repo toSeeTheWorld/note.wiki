@@ -11,3 +11,7 @@
 [MongoDB mongo.exe启动及闪退解决](http://blog.csdn.net/wyx_wx/article/details/76108662)  
 
 
+#### 下载链接
+[mongoDB下载链接合集](https://www.mongodb.org/dl/win32/x86_64-2008plus-ssl)
+
+
