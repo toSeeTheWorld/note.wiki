@@ -1,7 +1,7 @@
 [element](http://element-cn.eleme.io/#/zh-CN)  
 [Mint UI](http://mint-ui.github.io/#!/zh-cn)  
 [iView](https://www.iviewui.com/)  
-[vux](https://vux.li/#/zh-CN/README)  [vux引用时，vux-loader配置方法](https://blog.csdn.net/zhanglong_web/article/details/78699022)  
+[vux](https://vux.li/#/zh-CN/README) // [vux引用时，vux-loader配置方法](https://blog.csdn.net/zhanglong_web/article/details/78699022)  
 [YDUI Touch](http://www.ydui.org/)  
 [Vuetify](https://vuetifyjs.com/)  
 [Quasar](http://quasar-framework.org/)  
