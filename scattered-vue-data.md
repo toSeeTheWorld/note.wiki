@@ -14,7 +14,7 @@
 
 ### 解决方案
 [Vue 改变数组中对象的属性不重新渲染View的解决方案1](https://www.cnblogs.com/tugenhua0707/p/7440400.html)  
-[Vue 改变数组中对象的属性不重新渲染View的解决方案2](https://segmentfault.com/q/1010000010174029/a-1020000010176010)   
+[Vue 改变数组中对象的属性不重新渲染View的解决方案2 -- 强制视图刷新](https://segmentfault.com/q/1010000010174029/a-1020000010176010)   
 [v-model详解](http://www.php.cn/div-tutorial-370597.html)  
 [vue-cli+vux 构建过程 - 博客园](http://www.cnblogs.com/star-wind/p/6741974.html)  
 [.vue文件中name的作用](https://cn.vuejs.org/v2/api/#name)  
