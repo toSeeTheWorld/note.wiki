@@ -1,3 +1,4 @@
+#### 教程
 [node.js fs -- runoob](http://www.runoob.com/nodejs/nodejs-fs.html)  
 [node.js fs -- 简书](http://www.jianshu.com/p/5683c8a93511)  
 [node -- document en](https://nodejs.org/api/)  
@@ -6,3 +7,6 @@
 [node debug](http://i5ting.github.io/node-debug-tutorial/)  
 
 [node modules合集](https://github.com/toSeeTheWorld/note/wiki/node-modules)  
+
+#### 方案
+[node.js域名绑定与反向代理](https://www.imooc.com/article/1911)  
