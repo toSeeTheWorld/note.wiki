@@ -3,6 +3,7 @@
 [json-beautify](https://github.com/gre/json-beautify)  
 [rmdir-recursive](https://github.com/LightSpeedWorks/rmdir-recursive)  
 [captcha](https://github.com/trekjs/captcha)  
+[crypto-js](https://github.com/brix/crypto-js)  
 
 [path](http://nodejs.cn/api/path.html)  
 [fs](http://nodejs.cn/api/fs.html)  
