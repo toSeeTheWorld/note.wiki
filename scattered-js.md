@@ -21,4 +21,5 @@
 [Cookie,LocalStorage与sessionStorage对比](http://blog.csdn.net/lttxzmj/article/details/61921551)  
 [console.log不按顺序输出对象数组原因](https://segmentfault.com/q/1010000010232676)   
 [js的set与get方法介绍](https://www.cnblogs.com/chenjinxinlove/p/5195576.html)  
+[module.exports与exports关系 -- cnblogs](https://www.cnblogs.com/fayin/p/6831071.html)  
 
