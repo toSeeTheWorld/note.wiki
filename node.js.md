@@ -5,6 +5,7 @@
 [node -- document zh](http://nodejs.cn/api/path.html)  
 [cnode -- node.js中文社区](http://cnodejs.org/)  
 [node debug](http://i5ting.github.io/node-debug-tutorial/)  
+[node子进程模块 --SegmentFault](https://segmentfault.com/a/1190000005004946)  
 
 [node modules合集](https://github.com/toSeeTheWorld/note/wiki/node-modules)  
 
