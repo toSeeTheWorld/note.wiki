@@ -12,3 +12,4 @@
 #### 方案
 [node.js域名绑定与反向代理](https://www.imooc.com/article/1911)  
 [nodejs获取客户端IP Address](https://www.cnblogs.com/whitewolf/p/3572724.html)  
+[PM2 -- github](https://github.com/Unitech/PM2/) [PM2 -- cnblogs](https://www.cnblogs.com/lxg0/p/7771229.html) [PM2 -- cnblogs](https://www.cnblogs.com/liusixin/p/7007340.html) 
