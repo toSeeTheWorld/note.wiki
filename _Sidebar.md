@@ -1,6 +1,5 @@
 ## back end notes
 
-* [mongoDB](https://github.com/toSeeTheWorld/note/wiki/mongoDB)
 * [express](https://github.com/toSeeTheWorld/note/wiki/express)
 * [mysql.js](https://github.com/toSeeTheWorld/note/wiki/mysql)
 * [node.js](https://github.com/toSeeTheWorld/note/wiki/node.js)
