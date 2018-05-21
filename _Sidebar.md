@@ -14,10 +14,6 @@
 * [scattered data](https://github.com/toSeeTheWorld/note/wiki/scattered-vue-data)
 * [plugin Library](https://github.com/toSeeTheWorld/note/wiki/vue-plugin-Library)
 
-## html notes
-
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-
 ## css notes
 
 * [code fragment](https://github.com/toSeeTheWorld/note/wiki/css-code-fragment)
