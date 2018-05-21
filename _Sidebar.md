@@ -1,7 +1,6 @@
 ## back end notes
 
 * [node.js](https://github.com/toSeeTheWorld/note/wiki/node.js)
-* [scattered data](https://github.com/toSeeTheWorld/note/wiki/scattered-back-end-data)
 
 ## vue notes
 
