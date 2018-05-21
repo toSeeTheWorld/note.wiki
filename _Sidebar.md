@@ -1,7 +1,3 @@
-## back end notes
-
-* [node.js](https://github.com/toSeeTheWorld/note/wiki/node.js)
-
 ## vue notes
 
 * [vue.js official website](https://cn.vuejs.org/)
