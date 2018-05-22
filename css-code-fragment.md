@@ -49,6 +49,11 @@ filter:  alpha(opacity=80);
 -webkit-tap-highlight-color:rgba(0,0,0,0);  把它透明了
 ```
 
+### input框聚焦后默认蓝色边框问题
+```
+outline: none;
+```
+
 ### 阴影
 ```
 .shadow{ box-shadow: 0 0 3px #000;}
