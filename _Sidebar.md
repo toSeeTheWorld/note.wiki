@@ -2,9 +2,6 @@
 
 * [scattered data](https://github.com/toSeeTheWorld/note/wiki/scattered-js)
 
-## plugins
-* [plugin Library](https://github.com/toSeeTheWorld/note/wiki/plugin-Library)
-
 ## tools
 
 * [fiddler](https://github.com/toSeeTheWorld/note/wiki/fiddler)
