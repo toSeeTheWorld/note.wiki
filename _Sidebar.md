@@ -1,6 +1,5 @@
 ## javascript notes
 
-* [code fragment](https://github.com/toSeeTheWorld/note/wiki/js-code-fragment)  
 * [scattered data](https://github.com/toSeeTheWorld/note/wiki/scattered-js)
 
 ## plugins
