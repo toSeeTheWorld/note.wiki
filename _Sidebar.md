@@ -5,7 +5,6 @@
 ## tools
 
 * [fiddler](https://github.com/toSeeTheWorld/note/wiki/fiddler)
-* [image compression](https://tinypng.com/)
 * [webpack](https://github.com/toSeeTheWorld/note/wiki/webpack)
 * [scattered data](https://github.com/toSeeTheWorld/note/wiki/tools-scattered-data)
 * [docute](https://docute.js.org/#/zh-Hans/)
