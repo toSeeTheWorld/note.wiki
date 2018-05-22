@@ -1,7 +1,3 @@
-## vue notes
-
-* [plugin Library](https://github.com/toSeeTheWorld/note/wiki/vue-plugin-Library)
-
 ## css notes
 
 * [code fragment](https://github.com/toSeeTheWorld/note/wiki/css-code-fragment)
