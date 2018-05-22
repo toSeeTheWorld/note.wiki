@@ -1,7 +1,3 @@
-## css notes
-
-* [code fragment](https://github.com/toSeeTheWorld/note/wiki/css-code-fragment)
-
 ## javascript notes
 
 * [Lodash](https://github.com/toSeeTheWorld/note/wiki/Lodash)
