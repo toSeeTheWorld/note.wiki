@@ -1,7 +1,5 @@
 ## vue notes
 
-* [UI frame](https://github.com/toSeeTheWorld/note/wiki/UI-frame-powered-with-Vue)
-* [scattered data](https://github.com/toSeeTheWorld/note/wiki/scattered-vue-data)
 * [plugin Library](https://github.com/toSeeTheWorld/note/wiki/vue-plugin-Library)
 
 ## css notes
