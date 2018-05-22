@@ -1,7 +1,6 @@
 ## css notes
 
 * [code fragment](https://github.com/toSeeTheWorld/note/wiki/css-code-fragment)
-* [scattered data](https://github.com/toSeeTheWorld/note/wiki/css-scattered-data)
 
 ## javascript notes
 
