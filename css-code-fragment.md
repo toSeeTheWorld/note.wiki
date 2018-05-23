@@ -91,3 +91,31 @@ Example:
 </style>
 <div class="input" contenteditable placeholder="请输入文字"></div>  
 ```
+
+### 媒体查询
+```
+/*屏幕宽度在小于1280之间*/
+@media screen and (max-width: 1281px) {
+
+}
+
+/*屏幕宽度在1280和1536之间*/
+@media screen and (min-width: 1281px) and (max-width:1537px) {
+
+}
+
+/*屏幕宽度在1536和1792之间*/
+@media screen and (min-width: 1537px) and (max-width:1793px) {
+
+}
+
+/*屏幕宽度在1792和2048之间*/
+@media screen and (min-width: 1793px) and (max-width:2049px) {
+
+}
+
+/*屏幕宽度大于等于2048*/
+@media screen and (min-width: 2049px) {
+
+}
+```
