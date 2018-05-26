@@ -4,8 +4,6 @@
 
 ## tools
 
-* [fiddler](https://github.com/toSeeTheWorld/note/wiki/fiddler)
-* [webpack](https://github.com/toSeeTheWorld/note/wiki/webpack)
 * [scattered data](https://github.com/toSeeTheWorld/note/wiki/tools-scattered-data)
 * [tools online](https://github.com/toSeeTheWorld/note/wiki/tools-online)
 
