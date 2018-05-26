@@ -10,8 +10,3 @@
 ## UI&UE
 
 * [material resources](https://github.com/toSeeTheWorld/note/wiki/UIUE-material-resources)
-
-## others
-
-* [study website](https://github.com/toSeeTheWorld/note/wiki/study-website)  
-* [excellent work](https://github.com/toSeeTheWorld/note/wiki/excellent-work)  
