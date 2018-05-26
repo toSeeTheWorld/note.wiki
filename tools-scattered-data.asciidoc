@@ -1,3 +1,0 @@
-[chrome://about/](#)  
-
-[chrome浏览器解决跨域问题](http://blog.csdn.net/zhuzhiqiang_zhu/article/details/71104623)  
