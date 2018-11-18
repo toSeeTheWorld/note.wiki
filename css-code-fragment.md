@@ -78,6 +78,12 @@ outline: none;
 .shadow{ box-shadow: 0 0 3px #000;}
 ```
 
+### 兼容ios下iframe无法内滚问题
+```
+-webkit-overflow-scrolling: touch;
+overflow: auto;
+```
+
 ### 修改placeholder样式
 ```
 input::-webkit-input-placeholder {
