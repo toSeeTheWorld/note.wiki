@@ -117,6 +117,13 @@ Example:
 <div class="input" contenteditable placeholder="请输入文字"></div>  
 ```
 
+### 只有webkit核心浏览器的chrome、safari识别的CSS hack
+```
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+    /* Webkit内核兼容CSS */
+}
+```
+
 ### 媒体查询
 ```
 /*屏幕宽度在小于1280之间*/
