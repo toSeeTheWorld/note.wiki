@@ -49,7 +49,7 @@ display: -webkit-box;
 
 ### 清除浮动
 ```
-.selector:after {
+.clearfix:after {
   content: '';
   display: table;
   visibility: hidden;
